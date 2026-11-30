@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReHP - Privacy Policy</title>
+  <script>
+    (function() {
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('lang');
+      var supported = ['zh', 'zh-Hant', 'en', 'ja', 'ko'];
+      if (q && supported.indexOf(q) !== -1) {
+        window.location.replace('./' + q + '/');
+        return;
+      }
+      var nav = (navigator.language || 'en').toLowerCase();
+      var target = 'en';
+      if (nav.indexOf('zh') === 0) {
+        target = (nav.indexOf('hant') !== -1 || nav.indexOf('tw') !== -1 || nav.indexOf('hk') !== -1 || nav.indexOf('mo') !== -1) ? 'zh-Hant' : 'zh';
+      } else if (nav.indexOf('ja') === 0) {
+        target = 'ja';
+      } else if (nav.indexOf('ko') === 0) {
+        target = 'ko';
+      }
+      window.location.replace('./' + target + '/');
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=./en/" /></noscript>
+</head>
+<body></body>
+</html>

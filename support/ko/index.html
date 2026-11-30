@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReHP 고객 지원</title>
+  <style>
+    :root {
+      --bg: #F2F2F7;
+      --card: #FFFFFF;
+      --green: #34C759;
+      --green-soft: rgba(52, 199, 89, 0.14);
+      --text: #1C1C1E;
+      --sub: #636366;
+      --muted: #8E8E93;
+      --sep: #E5E5EA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1C1C1E;
+        --green: #30D158;
+        --green-soft: rgba(48, 209, 88, 0.2);
+        --text: #F2F2F7;
+        --sub: #AEAEB2;
+        --muted: #8E8E93;
+        --sep: #2C2C2E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "PingFang SC", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+      background: var(--green-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin: 0 0 10px; }
+    h3 { font-size: 15px; margin: 0 0 6px; }
+    p { margin: 0 0 12px; color: var(--sub); font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .lead { font-size: 15.5px; color: var(--text); }
+    .sec { padding-top: 16px; margin-top: 16px; border-top: 1px solid var(--sep); }
+    .sec:first-child { padding-top: 0; margin-top: 0; border-top: none; }
+    .email-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 10px 0 16px;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--green);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    
+      <div class="card hero">
+        <div class="badge">ReHP</div>
+        <h1>ReHP 고객 지원</h1>
+        <p class="lead">언제든 부담 없이 한 세트, 가볍게 에너지를 충전하세요.</p>
+      </div>
+      <div class="card">
+        <h2>개발자 문의</h2>
+        <p>이용 중 불편한 점, 버그 제보 또는 기능 제안이 있으시면 언제든 이메일로 연락해 주세요. 확인 후 빠르게 답변드리겠습니다:</p>
+        <p class="email-box">wxd2133@gmail.com</p>
+        <a class="cta" href="mailto:wxd2133@gmail.com?subject=ReHP%20Support">이메일 보내기</a>
+      </div>
+      <div class="card">
+        <h2>자주 묻는 질문(FAQ)</h2>
+        
+          <section class="sec">
+            <h3>1. HP는 어떻게 계산되나요?</h3>
+            <p>실제 운동한 시간에 비례해 적립됩니다(가벼운 이완 +20 HP/분, 가벼운 활력 +30 HP/분, 빠른 리프레시 +40 HP/분). 10초 이상 운동하면 기록되며 일일 강제 목표치는 없습니다.</p>
+          </section>
+          <section class="sec">
+            <h3>2. 운동 시간 조절이나 연속 운동은 어떻게 하나요?</h3>
+            <p>운동 시작 전 준비 화면에서 링 위의 조절점을 돌리면 1분~60분(한 바퀴 5분)까지 자유롭게 설정할 수 있으며 종목별로 자동 저장됩니다. "1세트 완료 후 자동 일시정지"를 끄면 연속 세트로 진행됩니다.</p>
+          </section>
+          <section class="sec">
+            <h3>3. 움직임 알림이 오지 않아요.</h3>
+            <p>앱 내 [설정 → 움직임 알림]이 켜져 있고 알림 요일이 하루 이상 선택되어 있는지, 그리고 기기 [설정 → 알림 → ReHP]에서 알림이 허용되어 있는지 확인해 주세요.</p>
+          </section>
+          <section class="sec">
+            <h3>4. 기기를 변경하면 기록이 동기화되나요?</h3>
+            <p>로그인 없는 간편함과 개인정보 보호를 위해 현재 버전의 모든 데이터는 기기 내부에만 저장됩니다. 앱을 삭제하면 저장된 기록도 함께 삭제됩니다.</p>
+          </section>
+      </div>
+    
+    <footer>© 2026 ReHP</footer>
+  </div>
+</body>
+</html>

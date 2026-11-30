@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReHP 隐私政策</title>
+  <style>
+    :root {
+      --bg: #F2F2F7;
+      --card: #FFFFFF;
+      --green: #34C759;
+      --green-soft: rgba(52, 199, 89, 0.14);
+      --text: #1C1C1E;
+      --sub: #636366;
+      --muted: #8E8E93;
+      --sep: #E5E5EA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1C1C1E;
+        --green: #30D158;
+        --green-soft: rgba(48, 209, 88, 0.2);
+        --text: #F2F2F7;
+        --sub: #AEAEB2;
+        --muted: #8E8E93;
+        --sep: #2C2C2E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "PingFang SC", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+      background: var(--green-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin: 0 0 10px; }
+    h3 { font-size: 15px; margin: 0 0 6px; }
+    p { margin: 0 0 12px; color: var(--sub); font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .lead { font-size: 15.5px; color: var(--text); }
+    .sec { padding-top: 16px; margin-top: 16px; border-top: 1px solid var(--sep); }
+    .sec:first-child { padding-top: 0; margin-top: 0; border-top: none; }
+    .email-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 10px 0 16px;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--green);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    
+      <div class="card hero">
+        <div class="badge">ReHP</div>
+        <h1>ReHP 隐私政策</h1>
+        <p class="meta">生效与更新日期：2026-11-28</p>
+        <p class="lead">ReHP 是一款极简、无压力的微运动与身体充能工具。我们高度重视您的隐私：本应用采用纯本地离线架构，无需注册账号，不收集、不上传、不出售您的任何个人数据。</p>
+      </div>
+      <div class="card">
+        
+          <section class="sec">
+            <h2>1. 数据收集与本地存储</h2>
+            <p>您的所有运动打卡记录（时长、完成时间、获得的健康值 HP）及应用偏好设置（触感、提示音、提醒时间、语言等）均仅保存在您设备本地沙盒（AsyncStorage）中，绝不会上传至任何远程服务器。</p>
+          </section>
+          <section class="sec">
+            <h2>2. 系统权限说明</h2>
+            <p>• 本地通知权限（可选）：仅用于在您开启「久坐提醒」或运动锁屏倒计时期间，由设备本地向您发送温和提醒。您可随时在应用内或 iOS 系统设置中关闭。<br/>• 灵动岛与实时活动（可选，iOS 16.1+）：仅用于在单组微运动进行期间在锁屏与灵动岛展示实时计时，不涉及任何远程推送（APNs）或位置追踪。</p>
+          </section>
+          <section class="sec">
+            <h2>3. 第三方服务与追踪</h2>
+            <p>ReHP 不接入任何第三方广告 SDK、行为分析追踪器或用户画像工具，不会跨应用追踪您的活动。</p>
+          </section>
+          <section class="sec">
+            <h2>4. 数据删除与控制权</h2>
+            <p>由于所有数据均存储在您的手机本地，卸载 ReHP 应用即可立即、彻底清除全部历史记录与设置数据。</p>
+          </section>
+          <section class="sec">
+            <h2>5. 联系我们</h2>
+            <p>如对本隐私政策有任何疑问或建议，请通过电子邮件联系我们：wxd2133@gmail.com</p>
+          </section>
+      </div>
+    
+    <footer>© 2026 ReHP</footer>
+  </div>
+</body>
+</html>

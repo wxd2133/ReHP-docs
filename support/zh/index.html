@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReHP 技术支持</title>
+  <style>
+    :root {
+      --bg: #F2F2F7;
+      --card: #FFFFFF;
+      --green: #34C759;
+      --green-soft: rgba(52, 199, 89, 0.14);
+      --text: #1C1C1E;
+      --sub: #636366;
+      --muted: #8E8E93;
+      --sep: #E5E5EA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1C1C1E;
+        --green: #30D158;
+        --green-soft: rgba(48, 209, 88, 0.2);
+        --text: #F2F2F7;
+        --sub: #AEAEB2;
+        --muted: #8E8E93;
+        --sep: #2C2C2E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "PingFang SC", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+      background: var(--green-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin: 0 0 10px; }
+    h3 { font-size: 15px; margin: 0 0 6px; }
+    p { margin: 0 0 12px; color: var(--sub); font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .lead { font-size: 15.5px; color: var(--text); }
+    .sec { padding-top: 16px; margin-top: 16px; border-top: 1px solid var(--sep); }
+    .sec:first-child { padding-top: 0; margin-top: 0; border-top: none; }
+    .email-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 10px 0 16px;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--green);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    
+      <div class="card hero">
+        <div class="badge">ReHP</div>
+        <h1>ReHP 技术支持</h1>
+        <p class="lead">随时来一组微运动，温和给身体回血。</p>
+      </div>
+      <div class="card">
+        <h2>联系开发者</h2>
+        <p>在使用过程中遇到任何问题、Bug 反馈或功能建议，欢迎随时发送邮件联系我们，我们会在收到后尽快回复：</p>
+        <p class="email-box">wxd2133@gmail.com</p>
+        <a class="cta" href="mailto:wxd2133@gmail.com?subject=ReHP%20Support">发送邮件反馈</a>
+      </div>
+      <div class="card">
+        <h2>常见问题（FAQ）</h2>
+        
+          <section class="sec">
+            <h3>1. 健康值（HP）是如何计算的？</h3>
+            <p>HP 按您实际完成的运动时长动态换算：舒缓回血类 +20 HP/分钟、轻松激活类 +30 HP/分钟、快速提神类 +40 HP/分钟。单次运动满 10 秒即可结算入账，无每日强制目标上限。</p>
+          </section>
+          <section class="sec">
+            <h3>2. 如何调整单组运动时长或开启连续循环？</h3>
+            <p>进入任意运动准备页后，直接拖动圆环上的圆点滑块即可自由设定 1～60 分钟时长（单圈 5 分钟，支持连续多圈旋转），系统会自动为您记忆每个动作的偏好时长。关闭「完成一组后自动暂停」即可进入连续累计模式。</p>
+          </section>
+          <section class="sec">
+            <h3>3. 为什么没有收到久坐提醒通知？</h3>
+            <p>请确认已在「设置 → 久坐提醒」中开启开关、至少勾选了一个提醒工作日，并在手机「系统设置 → 通知 → ReHP」中允许通知权限。</p>
+          </section>
+          <section class="sec">
+            <h3>4. 换手机后历史记录会自动同步吗？</h3>
+            <p>为保护隐私并保持极简免登录体验，当前版本所有数据均保存在设备本地。卸载应用会清除本地数据，后续版本将视需求规划 iCloud 备份与 Apple 健康同步支持。</p>
+          </section>
+      </div>
+    
+    <footer>© 2026 ReHP</footer>
+  </div>
+</body>
+</html>

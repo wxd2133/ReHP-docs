@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReHP 技術支援</title>
+  <style>
+    :root {
+      --bg: #F2F2F7;
+      --card: #FFFFFF;
+      --green: #34C759;
+      --green-soft: rgba(52, 199, 89, 0.14);
+      --text: #1C1C1E;
+      --sub: #636366;
+      --muted: #8E8E93;
+      --sep: #E5E5EA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1C1C1E;
+        --green: #30D158;
+        --green-soft: rgba(48, 209, 88, 0.2);
+        --text: #F2F2F7;
+        --sub: #AEAEB2;
+        --muted: #8E8E93;
+        --sep: #2C2C2E;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "PingFang SC", "Hiragino Sans", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 24px 16px 56px; }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+      background: var(--green-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin: 0 0 10px; }
+    h3 { font-size: 15px; margin: 0 0 6px; }
+    p { margin: 0 0 12px; color: var(--sub); font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .lead { font-size: 15.5px; color: var(--text); }
+    .sec { padding-top: 16px; margin-top: 16px; border-top: 1px solid var(--sep); }
+    .sec:first-child { padding-top: 0; margin-top: 0; border-top: none; }
+    .email-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 10px 0 16px;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--green);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    
+      <div class="card hero">
+        <div class="badge">ReHP</div>
+        <h1>ReHP 技術支援</h1>
+        <p class="lead">隨時來一組微運動，溫和為身體回血。</p>
+      </div>
+      <div class="card">
+        <h2>聯絡開發者</h2>
+        <p>使用過程中有任何問題回報或功能建議，歡迎隨時寄信與我們聯繫，我們將盡快回覆您：</p>
+        <p class="email-box">wxd2133@gmail.com</p>
+        <a class="cta" href="mailto:wxd2133@gmail.com?subject=ReHP%20Support">傳送郵件回饋</a>
+      </div>
+      <div class="card">
+        <h2>常見問題（FAQ）</h2>
+        
+          <section class="sec">
+            <h3>1. 健康值（HP）是如何計算的？</h3>
+            <p>HP 依實際運動時長動態換算：舒緩回血類 +20 HP/分鐘、輕鬆激活類 +30 HP/分鐘、快速提神類 +40 HP/分鐘。單次滿 10 秒即可結算入帳，不設每日強制上限。</p>
+          </section>
+          <section class="sec">
+            <h3>2. 如何調整運動時長或開啟連續循環？</h3>
+            <p>進入運動準備頁後，拖動圓環上的滑塊即可設定 1～60 分鐘時長（單圈 5 分鐘，支援多圈旋轉），系統會自動記憶各動作時長。關閉「完成一組後自動暫停」即可持續累計組數與時間。</p>
+          </section>
+          <section class="sec">
+            <h3>3. 為什麼沒有收到久坐提醒？</h3>
+            <p>請確認已在「設定 → 久坐提醒」開啟開關並選擇至少一個提醒日，且於手機「系統設定 → 通知 → ReHP」中允許通知權限。</p>
+          </section>
+          <section class="sec">
+            <h3>4. 更換手機後紀錄會自動同步嗎？</h3>
+            <p>為保護隱私並維持免登入極簡體驗，目前版本資料皆儲存在裝置本機，解除安裝將清除本機紀錄。</p>
+          </section>
+      </div>
+    
+    <footer>© 2026 ReHP</footer>
+  </div>
+</body>
+</html>
